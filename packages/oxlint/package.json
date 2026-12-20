@@ -41,6 +41,6 @@
   "dependencies": {},
   "devDependencies": {},
   "peerDependencies": {
-    "oxlint": "^1.97.0"
+    "oxlint": "^1.98.0"
   }
 }
